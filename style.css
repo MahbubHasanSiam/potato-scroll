@@ -1,0 +1,62 @@
+#scroll-tracker-float {
+  /* Positioning and style for the floating window */
+  position: fixed; 
+  top: 10px;
+  right: 10px;
+  padding: 10px;
+  background-color: #333333;
+  color: white;
+  border: 1px solid #007bff;
+  border-radius: 4px;
+  z-index: 10000;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  font-family: Arial, sans-serif;
+  width: 150px;
+  text-align: center;
+}
+
+#scroll-tracker-float h4 {
+  margin: 0 0 5px 0;
+  font-size: 14px;
+}
+
+#scroll-tracker-distance {
+  font-size: 18px;
+  font-weight: bold;
+  color: #aaffaa; 
+}
+
+#tracker-controls {
+  margin-top: 8px;
+  display: flex;
+  justify-content: space-around;
+}
+
+#tracker-controls button {
+  padding: 5px 8px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+#reset-btn {
+  background-color: #dc3545; /* Red */
+  color: white;
+}
+
+#start-stop-btn {
+  background-color: #28a745; /* Green */
+  color: white;
+}
+
+.stopped { /* Class to change button appearance when stopped */
+  background-color: #ffc107 !important; /* Yellow */
+}
+
+#status {
+  font-size: 10px;
+  margin-top: 5px;
+  color: #aaffaa;
+}

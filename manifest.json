@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Potato Scroll",
+  "version": "1.0",
+  "permissions": ["storage", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["style.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": { 
+    "default_title": "Potato Scroll Tracker",
+    "default_popup": "dashboard.html", 
+    "default_icon": {
+      "16": "potato 16.png",
+      "48": "potato 48.png",
+      "128": "potato 128.png"
+    }
+  }
+}

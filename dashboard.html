@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Scroll Tracker Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body { width: 350px; padding: 20px; }
+        h3 { margin-top: 20px; }
+        #global-controls { margin-top: 15px; text-align: center; }
+        #global-reset-btn { background-color: #dc3545; color: white; padding: 8px 15px; border-radius: 4px; border: none; cursor: pointer; }
+        #global-reset-btn:hover { background-color: #c82333; }
+        #site-list { margin-top: 15px; max-height: 200px; overflow-y: auto; }
+        .site-item { display: flex; justify-content: space-between; padding: 5px 0; border-bottom: 1px dashed #ccc; }
+        .site-name { font-weight: bold; }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  </head>
+  <body>
+    <h2>Scroll Distance Dashboard</h2>
+    <div id="global-controls">
+        <button id="global-reset-btn">Reset ALL Data</button>
+    </div>
+    
+    <h3>Total Scroll Distance</h3>
+    <p id="total-distance">0.00 m</p>
+
+    <h3>Scroll per Site (Top 5)</h3>
+    <canvas id="scrollChart" width="300" height="150"></canvas>
+
+    <h3>All Tracked Sites</h3>
+    <div id="site-list"></div>
+
+    <script src="dashboard.js"></script>
+  </body>
+</html>
